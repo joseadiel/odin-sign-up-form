@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Odin Sign-up Form</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="image-panel">
+        <img
+          src="images/green-leafed-plant.jpg"
+          alt="Green Leafed Plant"
+          class="background"
+        />
+        <div class="logo">
+          <img src="images/odin-head.png" alt="Odin Head" class="odin-head" />
+          <h1 class="odin-title">ODIN</h1>
+        </div>
+      </div>
+      <div class="form-panel">
+        <div class="form-intro">
+          <p>
+            This is not a real online service! You know need something like this
+            in your life to help you realize your deepest dreams. Sign up
+            <span>now</span> to get started.
+          </p>
+          <p>You <span>know</span> you want to.</p>
+        </div>
+        <div class="form-content">
+          <form action="#" id="signup-form">
+            <fieldset>
+              <legend>Let's do this!</legend>
+              <div class="fields">
+                <label for="first_name">FIRST NAME</label>
+                <input
+                  type="text"
+                  id="first_name"
+                  name="first_name"
+                  minlength="2"
+                  maxlength="50"
+                  required
+                />
+                <label for="email">EMAIL</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  maxlength="150"
+                  required
+                />
+                <label for="password">PASSWORD</label>
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  minlength="18"
+                  maxlength="50"
+                  required
+                />
+              </div>
+              <div class="fields">
+                <label for="last_name">LAST NAME</label>
+                <input
+                  type="text"
+                  id="last_name"
+                  name="last_name"
+                  minlength="2"
+                  maxlength="50"
+                  required
+                />
+                <label for="phone_number">PHONE NUMBER</label>
+                <input
+                  type="tel"
+                  id="phone_number"
+                  name="phone_number"
+                  maxlength="10"
+                  required
+                />
+                <label for="confirm_password">CONFIRM PASSWORD</label>
+                <input
+                  type="password"
+                  id="confirm_password"
+                  name="confirm_password"
+                  minlength="18"
+                  maxlength="50"
+                  required
+                />
+              </div>
+            </fieldset>
+          </form>
+        </div>
+        <div class="form-actions">
+          <button type="submit" form="signup-form">Create Account</button>
+          <p>Already have and account? <a href="#">Log in</a></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
